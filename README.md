@@ -1,5 +1,10 @@
 # AI Playground
 
+![Python](https://shields.io)
+![NumPy](https://shields.io)
+![Pandas](https://shields.io)
+![Scikit-Learn](https://shields.io)
+
 Just a personal sandbox where I mess around with Python, Machine Learning, and AI concepts. Mostly practice scripts, mini-projects, and things I built while learning from scratch.
 
 ### What's inside:
